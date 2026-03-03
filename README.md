@@ -1,4 +1,4 @@
-# Hi, I'm Shambhavi Mishra 👋
+# Hi, I'm Shambhavi Mishra 
 Aspiring Data Analyst passionate about transforming raw data into meaningful insights.
 
 # Skills & Tools
