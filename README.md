@@ -19,7 +19,7 @@ Interactive sales dashboard analyzing revenue, order trends, category performanc
 Project Link:  
 https://github.com/shambhavi0411/Sales-Dashboard-PowerBi-Sql
 
-# RoutePulse Logistics Dashboard
+# RoutePulse Logistics Dashboard | Power BI + Excel
 Multi-page Power BI dashboard analyzing logistics operations including hubs, drivers, vehicles, and delivery KPIs.
 
 Project Link:  
