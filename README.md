@@ -2,7 +2,7 @@
 
 Data Analyst with hands-on experience in SQL, Power BI, Excel, and Python — I turn raw transactional data into dashboards and insights that support real business decisions.
 
-[LinkedIn](https://www.linkedin.com/in/shambhavi-mishra-a22281319/) • **Email:** <mishrashambhavi1110@gmail.com>
+[LinkedIn](https://www.linkedin.com/in/shambhavi-mishra-a22281319/) • [Email](mailto:mishrashambhavi1110@gmail.com)
 
 # Skills & Tools
 - Languages & Querying: SQL (Joins, Aggregations, Window Functions) | Python (Pandas, NumPy, Matplotlib, Seaborn)
